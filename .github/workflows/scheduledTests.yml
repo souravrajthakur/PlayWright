@@ -2,7 +2,7 @@ name: UI+API Scheduled Tests
 
 on:
   schedule:
-    - cron: "30 0 * * *" # every day at 1:30AM UTC
+    - cron: "30 1 * * *" # every day at 7:00AM IST (01:30 UTC)
 
 permissions:
   contents: write
